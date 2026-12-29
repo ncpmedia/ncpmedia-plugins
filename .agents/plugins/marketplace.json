@@ -1,0 +1,20 @@
+{
+  "name": "ncpmedia-tools",
+  "plugins": [
+    {
+      "name": "ncpmedia",
+      "source": {
+        "source": "local",
+        "path": "./openai/ncpmedia"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Business & Operations"
+    }
+  ],
+  "interface": {
+    "displayName": "NCPMEDIA"
+  }
+}

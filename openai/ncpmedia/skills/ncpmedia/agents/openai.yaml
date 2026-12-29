@@ -1,0 +1,4 @@
+interface:
+  display_name: "NCPMEDIA"
+  short_description: "Prepare posts, ads and newsletters for review"
+  default_prompt: "Use $ncpmedia to draft an Instagram post in Greek and show me the preview."

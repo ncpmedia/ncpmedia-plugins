@@ -1,0 +1,46 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ncpmedia",
+  "version": "1.1.2",
+  "author": {
+    "name": "NCPMEDIA OÜ"
+  },
+  "description": "Prepare social posts, ad campaigns and newsletters with NCPMEDIA in Greek or English. Connected actions require account access and review.",
+  "keywords": [
+    "ncpmedia",
+    "social",
+    "advertising",
+    "campaigns",
+    "newsletter"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "NCPMEDIA",
+        "shortDescription": "Social posts and campaigns",
+        "longDescription": "Use NCPMEDIA to draft social posts, plan advertising campaigns, prepare email newsletters and check progress. Ask in Greek or English. Sign in with an existing NCPMEDIA account. Your available tools and permissions depend on your account. Keep the NCPMEDIA approval tab open, start each proposed task there and review the exact action before publishing, sending or spending.",
+        "developerName": "NCPMEDIA OÜ",
+        "category": "Business & Operations",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "defaultPrompt": [
+          "Ετοίμασε κείμενο για το Instagram για τα εγκαίνια του καφέ μας. Δείξε μου μόνο το προσχέδιο.",
+          "Ποια εργαλεία έχω διαθέσιμα στον λογαριασμό NCPMEDIA;",
+          "Plan a seven-day Meta campaign draft. Keep it inactive."
+        ],
+        "websiteURL": "https://www.ncpmedia.com/portal/terminal.php",
+        "supportURL": "https://www.ncpmedia.com/contact-us.html",
+        "termsOfServiceURL": "https://www.ncpmedia.com/terms-of-service.html",
+        "privacyPolicyURL": "https://www.ncpmedia.com/privacy-policy.html",
+        "logo": "./assets/ncp.png",
+        "composerIcon": "./assets/ncp.png",
+        "logoDark": "./assets/ncp.png",
+        "composerIconDark": "./assets/ncp.png"
+      }
+    }
+  },
+  "repository": "https://github.com/ncpmedia/ncpmedia-plugins",
+  "homepage": "https://www.ncpmedia.com/portal/terminal.php"
+}
