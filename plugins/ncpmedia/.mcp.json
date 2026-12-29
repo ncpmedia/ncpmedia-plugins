@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ncpmedia": {
+      "type": "http",
+      "url": "https://www.ncpmedia.com/portal/ncpmedia-mcp.php"
+    }
+  }
+}
